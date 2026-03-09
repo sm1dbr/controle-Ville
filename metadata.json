@@ -1,0 +1,7 @@
+{
+  "name": "Controle Ville",
+  "description": "Sistema de gestão predial sofisticado e acessível para administradores, zeladores, síndicos e porteiros.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
